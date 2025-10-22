@@ -1,0 +1,24 @@
+.App {
+	.header {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		position: absolute;
+		top: 0;
+		left: 0;
+		right: 0;
+		margin: 0 auto;
+		background-color: #ddd;
+		padding: 20px;
+
+		.searchInput {
+			padding: 5px;
+		}
+	}
+	.main {
+		display: flex;
+		justify-content: space-between;
+		gap: 20px;
+		padding: 20px;
+	}
+}
